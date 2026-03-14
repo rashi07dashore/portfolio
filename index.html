@@ -30,11 +30,55 @@
   <link rel="stylesheet" href="assets/css/responsive.css" />
 
   <style>
-    @media only screen and (min-width: 768px) and (max-width: 991px){
-      .responsive-nav{
+    @media only screen and (min-width: 768px) and (max-width: 991px) {
+      .responsive-nav {
         justify-content: space-around !important;
       }
     }
+
+    .skill-graph {
+      width: 260px;
+      margin: 15px;
+    }
+
+    .skill-label {
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .skill-bar {
+      height: 8px;
+      background: #151515;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .skill-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #ff7a18, #af002d);
+    }
+
+    .skill-text {
+      font-size: 14px;
+      margin-top: 6px;
+      opacity: 0.85;
+    }
+
+    .db-logos {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .db-logo {
+      height: 28px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.3));
+    }
+
+    @media (max-width: 767.98px) {}
   </style>
   
 </head>
@@ -171,20 +215,24 @@
               </div>
 
               <p class="lead">
-                I'm a Web Developer and AWS Cloud
-                Captain
+                Backend engineer building distributed systems and AI-driven automation.
+                <br />
+                Product-minded developer focused on shipping scalable, reliable software.
               </p>
               <div class="button-box d-flex flex-wrap align-items-center">
                 <a href="assets/resume/Rashi Dashore.pdf" class="btn vr-btn-secondary"
-                  download="Rashi Dashore">Download CV <i class="fa-solid fa-download"></i></a>
+                  download="Rashi Dashore">Download Resume <i class="fa-solid fa-download"></i></a>
                 <ul class="ul-reset social-icons">
         
                   <li>
-                    <a href="https://www.linkedin.com/in/rashi-dashore-27b14b248/" target="_blank"><i
+                    <a href="https://www.linkedin.com/in/rashi-dashore/" target="_blank"><i
                         class="fa-brands fa-linkedin-in"></i></a>
                   </li>
                   <li>
                     <a href="https://github.com/rashi07dashore" target="_blank"><i class="fa-brands fa-github"></i></a>
+                  </li>
+                  <li>
+                    <a href="https://leetcode.com/u/rashi_dashore/" target="_blank"><i class="fa-solid fa-code"></i></a>
                   </li>
                 </ul>
               </div>
@@ -205,6 +253,132 @@
 
     <!-- My RESUME SECTION START -->
     <section id="my-resume">
+      <!-- Experience Section -->
+      <section class="experience">
+        <div class="container">
+          <div class="row">
+            <div>
+              <div class="col-md-12">
+                <div class="section-header-center text-center">
+                  <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">
+                    My Experience
+                  </h2>
+                  <p class="wow fadeInUp" data-wow-delay=".4s">
+                    Crafting Success Through Experience: A Journey of Innovation
+                    and Growth.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ex-container">
+            <div class="ex-box">
+              <div>
+                <h3>Dice Enterprise Pvt. Ltd.</h3>
+              </div>
+              <div>
+                <h4>Software Development Engineer (Aug 2024 - Present)</h4>
+              </div>
+              <div>
+                <p>
+                  • Started as SDE Intern and converted to full-time based on performance.
+                </p>
+                <p>
+                  • Designed and scaled backend services using Java (Vert.x, Spring Boot) supporting 20K+ employees across 50+ enterprise clients.
+                </p>
+                <p>
+                  • Built high-throughput, async REST APIs integrating Cleartrip &amp; MakeMyTrip B2B, reducing booking latency by 30%.
+                </p>
+                <p>
+                  • Implemented budgeting and reimbursement automation pipelines (advances, cost centers, approvals), reducing manual finance operations by 40%.
+                </p>
+                <p>
+                  • Optimized MySQL performance via schema redesign, indexing, and query refactoring, achieving up to 60% reduction in P95 latency.
+                </p>
+                <p>
+                  • Built end-to-end observability and alerting using Grafana and AWS CloudWatch, enabling real-time monitoring and reducing production incident resolution time by ~50%.
+                </p>
+                <p>
+                  • Customized and deployed enterprise-grade Java workflows for clients including Delhivery, Bajaj Auto, Mahindra, and United Breweries, covering HRMS sync, SAP integration, policy enforcement, and travel amendments.
+                </p>
+                <p>
+                  • Designed integration specifications with Pinelabs for employee card-based payment authorization APIs, contributing to early architecture of a PaaS platform for travel, expenses, and accounts payable.
+                </p>
+                <p>
+                  • Built data ingestion and workflow orchestration pipelines for AI-powered invoice automation (PayableGPT.ai).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ex-container">
+            <div class="ex-box">
+              <div>
+                <h3>S3 Infosoft</h3>
+              </div>
+              <div>
+                <h4>Software Development Intern (Apr 2023 - Jun 2023)</h4>
+              </div>
+              <div>
+                <p>
+                  • Part of the team for Designing and Developing target scan website using Springboot.
+                </p>
+                <p>
+                  • Working on a web page that is compatible of showing results in different format like PDF, HTML, JSON.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ex-container">
+            <div class="ex-box">
+              <div>
+                <h3>Razaxe Technologies</h3>
+              </div>
+              <div>
+                <h4>Andriod and Web Development Intern (Aug 2023 - Dec 2023)</h4>
+              </div>
+              <div>
+                <p>
+                  • Updated and Deployed new website for the organisation using HTML, CSS, JavaScript and Bootstrap.
+                </p>
+                <p>
+                  • Contributed to the design, development, and testing of mobile applications within the Android Development team.
+                </p>
+                <p>
+                  • Worked in team to create a cutting-edge To-Do App with innovative No-Touch Controls.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ex-container">
+            <div class="ex-box">
+              <div>
+                <h3>Indore Municipal Coorporation (IMC)</h3>
+              <div>
+                <h4>Summer Intern (Aug 2023 - Sep 2023)</h4>
+              </div>
+              <div>
+                <p>
+                  • Completed a 45-day Government Internship at <b> Atal Indore City Transport Services Limited (AICTSL)</b>, focusing on
+Android application development and actively contributing to the "Chalo" app.
+              </p>
+                <p>
+                  • Implemented significant enhancements to the "Chalo" app, including the integration of the Bus Pass System during the
+                  internship.
+                </p>
+                <p>
+                  • Served as a Translator and Communicator for Foreign Delegates at the G-20 Summit in Indore, showcasing strong
+                  interpersonal and language skills.
+                </p>
+              </div>
+            </div>
+            </div>
+        </div>
+      </section>
+
       <!-- RESUME SECTION START -->
       <section class="resume-section" id="resume-section">
         <div class="container">
@@ -223,13 +397,25 @@
               <div class="resume-widget">
                 <div class="resume-item wow fadeInRight" data-wow-delay=".5s">
                   <div class="text">
-                    <div class="time">Oct 2020 - Present</div>
+                    <div class="time">Jun 2023 - May 2025</div>
                     <h3 class="resume-title">
-                      International Institute of Professional Studies DAVV, Indore India
+                      Master of Computer Applications
                     </h3>
                     <div class="institute">
-                      Master of Computer Applications(MCA) 
-                      <div> Cumulative GPA - 9.43</div>
+                      International Institute of Professional Studies, DAVV
+                      <div>CGPA 9.21 - Silver Medalist (University Topper)</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="resume-item wow fadeInRight" data-wow-delay=".55s">
+                  <div class="text">
+                    <div class="time">Oct 2020 - May 2023</div>
+                    <h3 class="resume-title">
+                      Bachelors of Computer Applications
+                    </h3>
+                    <div class="institute">
+                      International Institute of Professional Studies, DAVV
+                      <div>CGPA 9.01</div>
                     </div>
                   </div>
                 </div>
@@ -345,6 +531,48 @@
               </div>
             </div>
           </div>
+          <div class="row mt-100">
+            <div>
+              <div class="section-header wow fadeInUp" data-wow-delay=".4s">
+                <h2 class="section-title">
+                  <i class="fa-solid fa-users"></i>
+                  Leadership & Technical Community Impact
+                </h2>
+              </div>
+              <div class="resume-widget">
+                <div class="resume-item wow fadeInRight" data-wow-delay=".5s">
+                  <div class="text">
+                    <h3 class="resume-title">
+                      AWS
+                    </h3>
+                    <div class="time">AWS Cloud Captain (2024 - 2025)</div>
+                    <div class="institute">
+                      <ul>
+                        <li>Selected as 1 of 87 global AWS Cloud Captains.</li>
+                        <li>Led a university cloud community from 50 to 1,500+ members.</li>
+                        <li>Developed and delivered hands-on workshops on AWS, backend systems, and cloud architectures.</li>
+                        <li>Organized India’s largest AWS Student Community Day (700+ attendees), securing $3K in sponsorships.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="resume-item wow fadeInRight" data-wow-delay=".6s">
+                  <div class="text">
+                    <h3 class="resume-title">
+                      GirlScript Winter of Blockchain
+                    </h3>
+                    <div class="time">Program Manager (2024 - 2025)</div>
+                    <div class="institute">
+                      <ul>
+                        <li>Led 1,500+ contributors and 200+ mentors across open-source blockchain projects.</li>
+                        <li>Designed onboarding workflows, contribution pipelines, and mentorship frameworks for distributed student teams.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -360,7 +588,8 @@
                   My Skills
                 </h2>
                 <p class="wow fadeInUp" data-wow-delay=".4s">
-                  Patiently dedicated to refining skills in Web development and embracing challenges in Data Structures and Algorithms(DSA).                </p>
+                  Focused on backend systems, distributed architectures, and strong computer science foundations.
+                </p>
               </div>
             </div>
           </div>
@@ -369,30 +598,28 @@
             <div class="col-md-12">
               <div class="skills-widget d-flex flex-wrap justify-content-center align-items-center">
                 <div class="skill-item wow fadeInUp" data-wow-delay=".3s">
-                  <div class="skill-inner">
-                    <div class="icon-box">
-                      <img src="assets/img/icons/aws-icon.svg" alt="AWS" />
-                    </div>
-                  </div>
-                  <p>AWS</p>
+                  <h4>Languages</h4>
+                  <p>Java, C/C++, SQL</p>
                 </div>
-
                 <div class="skill-item wow fadeInUp" data-wow-delay=".4s">
-                  <div class="skill-inner">
-                    <div class="icon-box">
-                      <img src="assets/img/icons/springb.svg" alt="" />
-                    </div>
-                  </div>
-                  <p>Springboot</p>
+                  <h4>Backend &amp; Systems</h4>
+                  <p>Vert.x, Spring Boot, Hibernate, REST, GraphQL, Kafka, Redis</p>
                 </div>
-
                 <div class="skill-item wow fadeInUp" data-wow-delay=".5s">
-                  <div class="skill-inner">
-                    <div class="icon-box">
-                      <img src="assets/img/icons/sql.svg" alt="" />
-                    </div>
-                  </div>
-                  <p>SQL</p>
+                  <h4>Databases</h4>
+                  <p>MySQL, MongoDB</p>
+                </div>
+                <div class="skill-item wow fadeInUp" data-wow-delay=".6s">
+                  <h4>Cloud &amp; Infra</h4>
+                  <p>AWS (EC2, S3, RDS, Lambda, SQS, CloudWatch), Docker, Kubernetes, GCP (Compute Engine, BigQuery, Cloud Monitoring, IAM)</p>
+                </div>
+                <div class="skill-item wow fadeInUp" data-wow-delay=".7s">
+                  <h4>Foundations</h4>
+                  <p>Data Structures, Algorithms, OS, Networking</p>
+                </div>
+                <div class="skill-item wow fadeInUp" data-wow-delay=".8s">
+                  <h4>Tools</h4>
+                  <p>Git, GitHub, GitLab, Postman, JIRA</p>
                 </div>
               </div>
             </div>
@@ -400,97 +627,6 @@
         </div>
       </section>
       <!-- SKILLS SECTION END -->
-
-
-
-      <!-- Experience Section -->
-
-      <section class="experience">
-        <div class="container">
-          <div class="row">
-            <div>
-              <div class="col-md-12">
-                <div class="section-header-center text-center">
-                  <h2 class="section-title wow fadeInUp" data-wow-delay=".3s">
-                    My Experience
-                  </h2>
-                  <p class="wow fadeInUp" data-wow-delay=".4s">
-                    Crafting Success Through Experience: A Journey of Innovation
-                    and Growth.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="ex-container">
-            <div class="ex-box">
-              <div>
-                <h3>S3 Infosoft</h3>
-              </div>
-              <div>
-                <h4>Software Development Intern (Apr 2023 - Jun 2023)</h4>
-              </div>
-              <div>
-                <p>
-                  • Part of the team for Designing and Developing target scan website using Springboot.
-                </p>
-                <p>
-                  • Working on a web page that is compatible of showing results in different format like PDF, HTML, JSON.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ex-container">
-            <div class="ex-box">
-              <div>
-                <h3>Razaxe Technologies</h3>
-              </div>
-              <div>
-                <h4>Andriod and Web Development Intern (Aug 2023 - Dec 2023)</h4>
-              </div>
-              <div>
-                <p>
-                  • Updated and Deployed new website for the organisation using HTML, CSS, JavaScript and Bootstrap.
-                </p>
-                <p>
-                  • Contributed to the design, development, and testing of mobile applications within the Android Development team.
-                </p>
-                <p>
-                  • Worked in team to create a cutting-edge To-Do App with innovative No-Touch Controls.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ex-container">
-            <div class="ex-box">
-              <div>
-                <h3>Indore Municipal Coorporation (IMC)</h3>
-              <div>
-                <h4>Summer Intern (Aug 2023 - Sep 2023)</h4>
-              </div>
-              <div>
-                <p>
-                  • Completed a 45-day Government Internship at <b> Atal Indore City Transport Services Limited (AICTSL)</b>, focusing on
-Android application development and actively contributing to the "Chalo" app.
-              </p>
-                <p>
-                  • Implemented significant enhancements to the "Chalo" app, including the integration of the Bus Pass System during the
-                  internship.
-                </p>
-                <p>
-                  • Served as a Translator and Communicator for Foreign Delegates at the G-20 Summit in Indore, showcasing strong
-                  interpersonal and language skills.
-                </p>
-              </div>
-            </div>
-            </div>
-        </div>
-      </section>
-
-      <!-- End : Experience Section -->
 
     </section>
 
@@ -728,7 +864,7 @@ Android application development and actively contributing to the "Chalo" app.
               <div class="service-item d-flex flex-wrap align-items-center wow fadeInUp" data-wow-delay=".7s">
                 <div class="left-box d-flex flex-wrap align-items-center">
                   <span class="number">03</span>
-                  <h3 class="service-title">She Code Africa</h3>
+                  <h3 class="service-title">Acropolis Institute of Technology and Research, Indore</h3>
                 </div>
                 <div class="right-box">
                   <p>
@@ -1029,8 +1165,7 @@ Android application development and actively contributing to the "Chalo" app.
               <div class="section-header">
                 <h2 class="section-title">Let’s Connect!</h2>
                 <p>
-                  Get in touch with me to start a conversation or to connect with me. 
-                  I'd love to connect!
+                  Always open to collaborating, building, and supporting great ideas—feel free to say hello.
                 </p>
               </div>
             </div>
@@ -1054,7 +1189,7 @@ Android application development and actively contributing to the "Chalo" app.
                   </div>
                   <div class="text-box">
                     <p>Address</p>
-                    <a href="#">Indore, India</a>
+                    <a href="#">Pune, India</a>
                   </div>
                 </li>
               </ul>
@@ -1088,7 +1223,7 @@ Android application development and actively contributing to the "Chalo" app.
           <div class="copy-text">
             <p>
               &copy; 2024 All rights reserved by
-              <a href="https://www.linkedin.com/in/rashi-dashore-27b14b248/" target="_blank">Rashi Dashore</a>
+              <a href="https://www.linkedin.com/in/rashi-dashore/" target="_blank">Rashi Dashore</a>
             </p>
 
             <p class="auther">Developed by Rashi Dashore </p>
