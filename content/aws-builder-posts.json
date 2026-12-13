@@ -1,0 +1,92 @@
+[
+  {
+    "title": "AWS Spend Limits: A Safer Way for Beginners to Learn Cloud!",
+    "url": "https://builder.aws.com/content/3KRZxCHw1vPRaCOfC80pCcLmAzT/aws-spend-limits-a-safer-way-for-beginners-to-learn-cloud",
+    "date": "2026-10-09",
+    "tags": [
+      "aws-academy",
+      "aws-builders",
+      "ai-for-developers",
+      "developer",
+      "aspiring-developer"
+    ],
+    "excerpt": "Are you also afraid to launch an EC2 instance because of unexpected AWS bills? 😰 Not anymore! ☁️ AWS is introducing project-level spend limits to help students and new d…"
+  },
+  {
+    "title": "Weekend Creative Agent Challenge: Tomorrow Me — An AI Agent That Prepares Me for Tomorrow",
+    "url": "https://builder.aws.com/content/3IN62BJhdY7JnnwfNk9wLzH0u0D/weekend-creative-agent-challenge-tomorrow-me-an-ai-agent-that-prepares-me-for-tomorrow",
+    "date": "2026-08-24",
+    "tags": [
+      "agents",
+      "challenge",
+      "aws-community-builders",
+      "aws-student-builders-groups",
+      "developer-productivity"
+    ],
+    "excerpt": "Tomorrow Me is a autonomous AI agent that prepares you for tomorrow every evening. It observes your Google Calendar, tasks, weather, and past feedback, performs determini…"
+  },
+  {
+    "title": "RAG on AWS: What Actually Breaks in Production ?",
+    "url": "https://builder.aws.com/content/3C5EyM7a9NVfW9jW5xQNWV9Ty2F/rag-on-aws-what-actually-breaks-in-production",
+    "date": "2026-04-08",
+    "tags": [
+      "ai",
+      "agentic-ai",
+      "aws-builders",
+      "aws-community-builders",
+      "aws-cloud-clubs"
+    ],
+    "excerpt": "Most RAG demos look flawless - clean answers, zero hallucinations, near-instant results. But production systems are a completely different game. From broken chunking stra…"
+  },
+  {
+    "title": "From Monolith to Microservices on AWS: When Should Developers Actually Make the Switch?",
+    "url": "https://builder.aws.com/content/3B1V5DsnWQSC5G6VzAVMJNYzJJu/from-monolith-to-microservices-on-aws-when-should-developers-actually-make-the-switch",
+    "date": "2026-04-07",
+    "tags": [
+      "microservices",
+      "distributed-systems",
+      "distributed-architecture",
+      "devops",
+      "developer-tools"
+    ],
+    "excerpt": "After a deep dive with a fellow engineer, it hit me: the industry often treats microservices as a \"level up\" rather than a specific tool for a specific problem. That conv…"
+  },
+  {
+    "title": "No More Globally Unique S3 Bucket Names? How the New S3 Namespace Update Changes System Design for Developers",
+    "url": "https://builder.aws.com/content/2qmneJ5NMIgupiSetX9n6OZfIL0/no-more-globally-unique-s-bucket-names-how-the-new-s-namespace-update-changes-system-design-for-developers",
+    "date": "2026-03-16",
+    "tags": [
+      "amazon-s3",
+      "newsletter",
+      "aspiring-developer",
+      "distributed-systems",
+      "software-development"
+    ],
+    "excerpt": "AWS announced an update introducing Account-Regional Namespaces for S3 general-purpose buckets. While this might sound like a small change, it significantly improves how …"
+  },
+  {
+    "title": "Becoming an AWS Cloud Captain: My Experience",
+    "url": "https://builder.aws.com/content/2nVVF2auGoGPuYQFciCJOblJHSx/becoming-an-aws-cloud-captain-my-experience",
+    "date": "2024-10-16",
+    "tags": [
+      "awscloudclubs",
+      "experience",
+      "tech",
+      "aws-user-groups",
+      "awscommunity"
+    ],
+    "excerpt": "Do you want to become the next AWS Cloud Captain? Check out my pro tips and experience before applying!"
+  },
+  {
+    "title": "Enhancing JWT Authentication in Vert.x with Amazon Q Developer",
+    "url": "https://builder.aws.com/content/2mAG35u2HQGeAYx09meAVbW6BDm/enhancing-jwt-authentication-in-vertx-with-amazon-q-developer",
+    "date": "2024-09-16",
+    "tags": [
+      "amazon-q-developer",
+      "vertx",
+      "authentication",
+      "vscode"
+    ],
+    "excerpt": "I had this assignment at my internship and I though why not do it with the help of Amazon Q Developer?"
+  }
+]

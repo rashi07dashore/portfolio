@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "chatbot-html-css-js-rashi",
+    "name": "Chatbot_html-css-js_Rashi",
+    "description": "This chatbot is created by using html, css and Javascript",
+    "url": "https://github.com/rashi07dashore/Chatbot_html-css-js_Rashi",
+    "homepage": null,
+    "language": "CSS",
+    "stars": 3,
+    "topics": []
+  },
+  {
+    "slug": "dsa-programs",
+    "name": "DSA-Programs",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/DSA-Programs",
+    "homepage": null,
+    "language": "Java",
+    "stars": 2,
+    "topics": []
+  },
+  {
+    "slug": "enotes-tracker",
+    "name": "Enotes_Tracker",
+    "description": "Web application created to keep records of tasks. Created with using Spring MVC, Hibernate and MySQL",
+    "url": "https://github.com/rashi07dashore/Enotes_Tracker",
+    "homepage": null,
+    "language": "Java",
+    "stars": 2,
+    "topics": []
+  },
+  {
+    "slug": "resumebuilder",
+    "name": "ResumeBuilder",
+    "description": "Resume Builder using python and Django. Login, create, edit and download CV's.",
+    "url": "https://github.com/rashi07dashore/ResumeBuilder",
+    "homepage": null,
+    "language": "CSS",
+    "stars": 2,
+    "topics": []
+  },
+  {
+    "slug": "qrgenerator-tkinter",
+    "name": "QrGenerator_tkinter",
+    "description": "This is a qr code generator using Tkinter GUI. We can customize the saving location of the qr-code also can customize the size of qr-code image",
+    "url": "https://github.com/rashi07dashore/QrGenerator_tkinter",
+    "homepage": null,
+    "language": "Python",
+    "stars": 2,
+    "topics": []
+  },
+  {
+    "slug": "techtrend",
+    "name": "TechTrend",
+    "description": "Tech Trend is an ecommerce website that is focused to buy and sell tech products that are in trend. Admins can perform CRUD operations on the products and buyers can buy the tech trend products.",
+    "url": "https://github.com/rashi07dashore/TechTrend",
+    "homepage": null,
+    "language": "CSS",
+    "stars": 2,
+    "topics": []
+  },
+  {
+    "slug": "crick-informer",
+    "name": "Crick-Informer",
+    "description": "Crick Informer is a SpringBoot- Angular Website that fetches live cricket match data and stores it in MySQL Database",
+    "url": "https://github.com/rashi07dashore/Crick-Informer",
+    "homepage": "",
+    "language": "TypeScript",
+    "stars": 1,
+    "topics": []
+  },
+  {
+    "slug": "core-java-practice-2",
+    "name": "Core-Java-Practice-2",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/Core-Java-Practice-2",
+    "homepage": null,
+    "language": "Java",
+    "stars": 1,
+    "topics": []
+  },
+  {
+    "slug": "iwp-assignment",
+    "name": "IWP-ASSIGNMENT",
+    "description": "These are the web development projects I did in my college",
+    "url": "https://github.com/rashi07dashore/IWP-ASSIGNMENT",
+    "homepage": null,
+    "language": "HTML",
+    "stars": 1,
+    "topics": []
+  },
+  {
+    "slug": "core-java-practice",
+    "name": "Core-java-practice",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/Core-java-practice",
+    "homepage": null,
+    "language": "Java",
+    "stars": 1,
+    "topics": []
+  },
+  {
+    "slug": "conm-repository",
+    "name": "conm_repository",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/conm_repository",
+    "homepage": null,
+    "language": "Java",
+    "stars": 1,
+    "topics": []
+  },
+  {
+    "slug": "rashi07dashore",
+    "name": "rashi07dashore",
+    "description": "README Repo for account",
+    "url": "https://github.com/rashi07dashore/rashi07dashore",
+    "homepage": null,
+    "language": null,
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "tomorrow-me",
+    "name": "Tomorrow-Me",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/Tomorrow-Me",
+    "homepage": null,
+    "language": "Python",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "taskflow-rashi-dashore",
+    "name": "taskflow-rashi_dashore",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/taskflow-rashi_dashore",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "portfolio",
+    "name": "portfolio",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/portfolio",
+    "homepage": null,
+    "language": "CSS",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "eventtrackingsystem",
+    "name": "eventTrackingSystem",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/eventTrackingSystem",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "spring-orm",
+    "name": "Spring-ORM",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/Spring-ORM",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "spring-mvc-search",
+    "name": "Spring-MVC-Search",
+    "description": "Mini project to search words, Created using Spring MVC",
+    "url": "https://github.com/rashi07dashore/Spring-MVC-Search",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "spring-mvc-practice",
+    "name": "Spring-MVC-Practice",
+    "description": null,
+    "url": "https://github.com/rashi07dashore/Spring-MVC-Practice",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  },
+  {
+    "slug": "spring-jdbc-practice",
+    "name": "Spring-JDBC-Practice",
+    "description": "Contains all programs of spring core ",
+    "url": "https://github.com/rashi07dashore/Spring-JDBC-Practice",
+    "homepage": null,
+    "language": "Java",
+    "stars": 0,
+    "topics": []
+  }
+]

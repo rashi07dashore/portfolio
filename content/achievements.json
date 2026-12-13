@@ -1,0 +1,73 @@
+[
+  {
+    "icon": "star",
+    "title": "Grafana Champion",
+    "year": "Nov 2026 — Present",
+    "text": "Grafana Labs Champion: sharing observability knowledge with the community.",
+    "logo": "assets/logos/grafana.svg"
+  },
+  {
+    "icon": "docker",
+    "title": "Docker Captain",
+    "year": "",
+    "text": "Docker Captain: helping engineers adopt cloud-native and containerization practices.",
+    "logo": "assets/img/logos/docker-captain.png"
+  },
+  {
+    "icon": "aws",
+    "title": "AWS Community Builder",
+    "year": "",
+    "text": "Member of the AWS Community Builders program.",
+    "logo": "assets/img/logos/aws-community-builder.png"
+  },
+  {
+    "icon": "grant",
+    "title": "2x AWS Builders Welcome Grant Recipient",
+    "year": "",
+    "text": "Awarded the AWS Builders Welcome Grant twice.",
+    "logo": "assets/logos/aws-light.svg"
+  },
+  {
+    "icon": "medal",
+    "title": "Silver Medalist, MCA, DAVV",
+    "year": "2025",
+    "text": "9.21 CGPA, top of a batch of 100+.",
+    "logo": "assets/img/logos/davv.png"
+  },
+  {
+    "icon": "medal",
+    "title": "Gold Medalist, BCA, DAVV",
+    "year": "2023",
+    "text": "Gold medal for BCA at DAVV; 9.01 CGPA, batch topper.",
+    "logo": "assets/img/logos/davv.png"
+  },
+  {
+    "icon": "users",
+    "title": "Led 1,500+ contributors and 200+ mentors",
+    "year": "2024",
+    "text": "Program Manager, Winter of Blockchain: distributed open-source blockchain projects.",
+    "logo": "assets/img/logos/winter-of-blockchain.png"
+  },
+  {
+    "icon": "briefcase",
+    "title": "Centralised Placement Cell Coordinator, DAVV",
+    "year": "2022 — 2025",
+    "text": "Three years coordinating placement drives for 1,000+ students.",
+    "logo": "assets/img/logos/placement-cell.png"
+  },
+  {
+    "title": "Certifications",
+    "year": "",
+    "text": "Professional certifications in cloud, databases and software architecture. Verified credentials are listed on LinkedIn.",
+    "link": "https://www.linkedin.com/in/rashi-dashore/details/certifications/",
+    "linkLabel": "View certifications on LinkedIn",
+    "logo": "assets/logos/certification.png"
+  },
+  {
+    "title": "LeetCode",
+    "year": "",
+    "text": "Public problem-solving profile.",
+    "link": "https://leetcode.com/u/rashi_dashore/",
+    "logo": "assets/logos/leetcode.png"
+  }
+]

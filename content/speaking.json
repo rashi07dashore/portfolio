@@ -1,0 +1,80 @@
+{
+  "profile": "https://sessionize.com/rashi-dashore/",
+  "events": [
+    {
+      "name": "AI Agents Day",
+      "date": "December 2026",
+      "url": "https://aiagents.day"
+    },
+    {
+      "name": "AWS Student Community Day Mysuru 2026",
+      "date": "November 2026",
+      "location": "Mysuru, India",
+      "url": "https://scd.awsmysuru.in"
+    },
+    {
+      "name": "Grafana & Friends Virtual 2027",
+      "date": "November 2026"
+    },
+    {
+      "name": "Docker Captain's Summit Mexico",
+      "date": "October 2026",
+      "location": "Mexico City, Mexico"
+    },
+    {
+      "name": "AWS Student User Group Philippines: Re:invent Meetup",
+      "date": "March 2026"
+    },
+    {
+      "name": "GDG IIPS 2026 Meetup",
+      "date": "January 2026",
+      "location": "Indore, India"
+    },
+    {
+      "name": "SCA Port Harcourt",
+      "session": "Getting Started in Open Source",
+      "date": "October 2025",
+      "location": "Port Harcourt, Nigeria"
+    },
+    {
+      "name": "AWS Re:Inforce 2025",
+      "date": "June 2025",
+      "location": "Philadelphia, Pennsylvania, United States"
+    },
+    {
+      "name": "AWS Re:Invent 2024",
+      "date": "November 2024",
+      "location": "Las Vegas, Nevada, United States",
+      "url": "https://aws.amazon.com/events/reinvent/"
+    },
+    {
+      "name": "AWS Student Community Day Indore",
+      "date": "September 2024",
+      "location": "Indore, India"
+    },
+    {
+      "name": "Global Fintech Fest India 2024",
+      "date": "September 2024",
+      "location": "Mumbai, India"
+    },
+    {
+      "name": "AWS Student Community Day Pune",
+      "date": "September 2024",
+      "location": "Pune, India"
+    }
+  ],
+  "photos": [
+    {
+      "src": "assets/img/talks/aws-scd-mysuru-2026-stage.jpg",
+      "alt": "Rashi Dashore speaking on stage at AWS Student Community Day Mysuru 2026",
+      "caption": "AWS Student Community Day Mysuru 2026",
+      "pos": "30% 50%"
+    },
+    {
+      "src": "assets/img/talks/observabilitycon-on-the-road.jpg",
+      "alt": "Rashi Dashore in a Grafana Champions sweatshirt at the ObservabilityCON on the Road welcome board",
+      "caption": "ObservabilityCON on the Road",
+      "pos": "50% 78%"
+    }
+  ]
+}

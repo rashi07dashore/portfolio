@@ -1,0 +1,137 @@
+{
+  "name": "Rashi Dashore",
+  "url": "https://rashidashore.dev",
+  "title": "Software Engineer II, Backend / Distributed Systems / Fintech Payments",
+  "employer": "Rakuten (Rakuten Pay / Rakuten Payments), Bengaluru, India",
+  "email": "dash.rashi07@gmail.com",
+  "location": "Bengaluru, India",
+  "tagline": "Backend engineer building high-throughput payment systems and event-driven distributed architectures.",
+  "availability": "Open to backend, platform, distributed systems, cloud, AI engineer and Forward Deployed Engineering (FDE) roles. Open to visa sponsorship discussions.",
+  "formEndpoint": "",
+  "turnstileSiteKey": "",
+  "analyticsDomain": "",
+  "links": [
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rashi-dashore/"
+    },
+    {
+      "key": "github",
+      "label": "GitHub",
+      "url": "https://github.com/rashi07dashore"
+    },
+    {
+      "key": "leetcode",
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/rashi_dashore/"
+    },
+    {
+      "key": "aws",
+      "label": "AWS Builder",
+      "url": "https://builder.aws.com/community/@rashi07"
+    },
+    {
+      "key": "devto",
+      "label": "Dev.to",
+      "url": "https://dev.to/rashi_dashore07"
+    },
+    {
+      "key": "medium",
+      "label": "Medium",
+      "url": "https://medium.com/@dash.rashi07"
+    }
+  ],
+  "badges": [
+    {
+      "icon": "docker",
+      "label": "Docker Captain"
+    },
+    {
+      "icon": "grafana",
+      "label": "Grafana Champion"
+    },
+    {
+      "icon": "aws",
+      "label": "AWS Community Builder"
+    },
+    {
+      "icon": "grant",
+      "label": "2x AWS Builders Welcome Grant Recipient"
+    },
+    {
+      "icon": "medal",
+      "label": "Silver Medalist · MCA, DAVV 2025 · 9.21 CGPA"
+    },
+    {
+      "icon": "medal",
+      "label": "Gold Medalist · BCA, DAVV 2023"
+    }
+  ],
+  "keywords": [
+    "Java",
+    "Kotlin",
+    "Apache Kafka",
+    "Vert.x",
+    "Spring Boot",
+    "Microservices",
+    "Distributed Systems",
+    "AWS",
+    "Fintech Payments",
+    "Event-Driven Architecture",
+    "Redis",
+    "MySQL",
+    "Kubernetes",
+    "Docker",
+    "System Design"
+  ],
+  "stats": [
+    {
+      "value": 5,
+      "suffix": "M+",
+      "label": "monthly requests",
+      "note": "Dice"
+    },
+    {
+      "value": 1500,
+      "suffix": " QPS",
+      "prefix": "~",
+      "label": "payment-path service",
+      "note": "Rakuten"
+    },
+    {
+      "value": 60,
+      "suffix": "%",
+      "label": "reporting API latency cut",
+      "note": "Dice"
+    },
+    {
+      "value": 30,
+      "suffix": "%",
+      "label": "booking latency cut",
+      "note": "Dice"
+    },
+    {
+      "value": 50,
+      "suffix": "%",
+      "label": "faster incident resolution",
+      "note": "Dice"
+    }
+  ],
+  "howIWork": [
+    "Boring code, quiet pagers. I build payment systems that stay calm under load.",
+    "If I can't measure it, I don't trust it. Services ship with tracing and P50, P95 and P99 latency from day one.",
+    "Tokyo and Bengaluru, JST and IST. I write things down so teams in any timezone can keep moving.",
+    "Good developer experience is part of the product, not a nice-to-have."
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "Professional working"
+    },
+    {
+      "name": "Hindi",
+      "level": "Native / bilingual"
+    }
+  ]
+}

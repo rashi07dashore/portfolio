@@ -1,0 +1,11 @@
+{
+  "name": "rashi-dashore-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "DEV=1 node build.mjs && python3 -m http.server 8000",
+    "serve": "node build.mjs && python3 -m http.server 8000",
+    "deploy": "node build.mjs && bash scripts/deploy.sh"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "roles": [
+    {
+      "id": "rakuten",
+      "company": "Rakuten",
+      "title": "Software Engineer II",
+      "dates": "April 2026 — Present",
+      "location": "Bengaluru, Karnataka, India",
+      "summary": "Backend engineer on the Rakuten Pay payments platform, one of Japan's largest digital payment platforms. Owns microservices in the shopper and merchant transaction flows, working with teams across Tokyo and Bengaluru (JST/IST) in a high-velocity fintech environment.",
+      "bullets": [
+        {
+          "text": "Contributed to the end-to-end migration of production payment microservices from Rakuten One Cloud (ROC) to AWS, covering compute, data, caching, messaging and delivery:",
+          "sub": [
+            "Containerized workloads on Amazon EKS and EC2 with horizontal pod and node autoscaling for elastic capacity under peak load",
+            "Migrated MySQL to Amazon Aurora MySQL, including schema and data migration, cutover planning and validation",
+            "Moved Redis to Amazon ElastiCache with high-availability replication and failover",
+            "Migrated Apache Kafka event streaming to AWS, preserving ordering and delivery guarantees",
+            "Rebuilt CI/CD pipelines and deployment setup for AWS, with rollback strategy and observability"
+          ]
+        },
+        {
+          "text": "Operated and optimized a payment-path microservice sustaining ~1,500 QPS at peak."
+        },
+        {
+          "text": "Reduced latency by 30% on barcode generation in Rakuten Pay's shopper payment flow: identified the bottleneck, redesigned the microservice architecture, and drove it from problem definition to production deployment on the live app."
+        },
+        {
+          "text": "Built an LLM-powered Jira + GitLab triage agent that classifies incoming issues, suggests assignees and links related commits, cutting manual triage overhead."
+        },
+        {
+          "text": "Built an LLM-powered unit test generation agent that analyzes service code and produces contextually accurate tests, shortening time-to-coverage on new microservices."
+        }
+      ],
+      "tags": [
+        "Java",
+        "Kotlin",
+        "AWS (EKS, EC2, Aurora MySQL, ElastiCache, Auto Scaling)",
+        "Kafka",
+        "Redis",
+        "MySQL",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Microservices",
+        "Distributed Systems",
+        "LLM agents"
+      ],
+      "diagram": "rakuten",
+      "logo": "rakuten.png",
+      "logoBare": true
+    },
+    {
+      "id": "dice",
+      "company": "Dice",
+      "title": "Software Development Engineer",
+      "dates": "August 2024 — April 2026",
+      "duration": "1 yr 9 mo",
+      "location": "Pune, Maharashtra, India",
+      "summary": "Backend engineer on a travel and expense (T&E) platform serving 50+ enterprise clients across APAC.",
+      "bullets": [
+        {
+          "text": "Built a reactive, non-blocking API layer (Java + Vert.x) handling 5M+ monthly requests across 50+ enterprise clients, chosen for a lower memory footprint and non-blocking I/O under sustained APAC peak traffic."
+        },
+        {
+          "text": "Rearchitected Cleartrip and MakeMyTrip B2B integrations from synchronous HTTP chains to async parallel dispatch, reducing P95 booking latency by 30% under production peak load."
+        },
+        {
+          "text": "Designed and implemented a Kafka-based event pipeline for expense workflow processing, built for durability and replay under partial failures, processing millions of events monthly across decoupled services."
+        },
+        {
+          "text": "Optimized critical expense reporting queries with composite indexing, covering indexes and pagination restructuring, reducing P95 API latency by 60% on the highest-traffic endpoint."
+        },
+        {
+          "text": "Built an end-to-end observability stack (Grafana dashboards + CloudWatch alarms) with P50/P95/P99 latency tracking, reducing mean time to detection and incident resolution time by 50%."
+        },
+        {
+          "text": "Delivered enterprise integrations (SAP, HRMS, Oracle Cloud Marketplace) for Delhivery, Bajaj Auto and Mahindra, enabling automated travel policy enforcement and expense workflows at scale."
+        },
+        {
+          "text": "Contributed to Pinelabs payment authorization API design, helping define the architecture for a scalable travel and expense PaaS integration layer."
+        },
+        {
+          "text": "Added a Redis caching layer to reduce repeated database hits on high-frequency read paths, improving response times under peak load."
+        }
+      ],
+      "tags": [
+        "Java",
+        "Vert.x",
+        "Kotlin",
+        "Spring Boot",
+        "Kafka",
+        "Redis",
+        "MySQL",
+        "AWS CloudWatch",
+        "Grafana",
+        "Docker",
+        "REST APIs",
+        "Event-Driven Architecture"
+      ],
+      "diagram": "dice",
+      "logo": "dice.png"
+    }
+  ],
+  "earlier": [
+    {
+      "role": "Centralised Placement Cell Coordinator",
+      "org": "Devi Ahilya Vishwavidyalaya, Indore",
+      "dates": "Jun 2022 — May 2025",
+      "text": "Ran on-campus placement drives; maintained centralized student data systems; liaison between HR teams and 1,000+ students; end-to-end scheduling and interview logistics.",
+      "logo": "placement-cell.png"
+    },
+    {
+      "role": "Program Manager",
+      "org": "Winter of Blockchain",
+      "dates": "Jun 2024 — Oct 2024",
+      "text": "Led 1,500+ contributors and 200+ mentors across distributed open-source blockchain projects; built onboarding workflows and mentorship frameworks.",
+      "logo": "winter-of-blockchain.png"
+    },
+    {
+      "role": "Summer Intern",
+      "org": "Indore Municipal Corporation",
+      "dates": "Jun 2023 — Sep 2023",
+      "text": "Built QR-based digital bus pass workflows for the Chalo transport app (10,000+ daily commuters); secure QR validation; supported production during the G20 Summit; liaison for international delegates.",
+      "logo": "indore-mc.png"
+    },
+    {
+      "role": "Software Developer Intern",
+      "org": "S3Infosoft",
+      "dates": "Apr 2023 — Jun 2023",
+      "text": "Built a target scanning web application with multi-format output (PDF, HTML, JSON).",
+      "logo": "s3infosoft.png"
+    },
+    {
+      "role": "Mentor",
+      "org": "GirlScript Summer of Code",
+      "dates": "Apr 2024 — Aug 2024",
+      "text": "Open-source mentorship.",
+      "logo": "girlscript.png"
+    },
+    {
+      "role": "Content Writer Intern",
+      "org": "GirlScript Foundation",
+      "dates": "Apr 2024 — Aug 2024",
+      "text": "Technical and educational content for the Education Outreach Program.",
+      "logo": "girlscript.png"
+    },
+    {
+      "role": "OSS Mentee",
+      "org": "Codess.Cafe",
+      "dates": "May 2024 — Aug 2024",
+      "text": "Open-source mentee program.",
+      "logo": "codess-cafe.png"
+    },
+    {
+      "role": "Web Development Intern",
+      "org": "Razaxe Technologies",
+      "dates": "Aug 2023 — Dec 2023",
+      "text": "Web development.",
+      "logo": "razaxe.png"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications",
+      "school": "International Institute of Professional Studies (IIPS), DAVV, Indore",
+      "dates": "Oct 2023 — May 2025",
+      "note": "CGPA 9.21/10 · Silver Medalist · batch of 100+",
+      "logo": "davv.png"
+    },
+    {
+      "degree": "Bachelor of Computer Applications",
+      "school": "International Institute of Professional Studies (IIPS), DAVV, Indore",
+      "dates": "Oct 2020 — Jun 2023",
+      "note": "CGPA 9.01/10 · Gold Medalist · Batch Topper",
+      "logo": "davv.png"
+    }
+  ]
+}

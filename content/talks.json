@@ -1,0 +1,56 @@
+[
+  {
+    "title": "From Docker Compose to AWS",
+    "event": "AWS Student Community Day Mysuru 2026",
+    "role": "Speaker",
+    "date": "November 2026",
+    "image": "assets/img/talks/aws-scd-mysuru-2026-talk.jpg",
+    "alt": "Rashi Dashore presenting at AWS Student Community Day Mysuru 2026, in front of a slide titled It works on my laptop, now what?",
+    "description": "Took a containerized app from \"it works on my laptop\" to AWS: where container images live, how containers get permissions, where secrets go, and how users reach the app, mapping every line of a Docker Compose file to an AWS service.",
+    "tags": [
+      "AWS",
+      "Docker",
+      "Containers",
+      "Community"
+    ]
+  },
+  {
+    "title": "Introduction to AWS: Cloud Computing Made Simple",
+    "event": "AWS Cloud Club, IIPS DAVV",
+    "role": "Speaker · Cloud Club Captain",
+    "image": "assets/img/talks/iips-davv.jpg",
+    "alt": "Rashi presenting at the AWS Cloud Club inaugural session at IIPS DAVV",
+    "description": "Delivered the inaugural session of the AWS Cloud Club at IIPS DAVV, attended by over 110 participants. Covered the fundamentals of cloud computing, introduced AWS, and gave guidance on how to start learning AWS.",
+    "tags": [
+      "AWS",
+      "Cloud Computing",
+      "Community"
+    ]
+  },
+  {
+    "title": "AWS Hands-on in Website Development",
+    "event": "Online webinar · IIPS DAVV",
+    "role": "Speaker (co-hosted with Omshree Bhutani)",
+    "image": "assets/img/talks/webinar.png",
+    "alt": "AWS hands-on website development webinar poster",
+    "description": "A hands-on session on deploying websites with AWS. Walked attendees through deploying a static site on Amazon S3 (bucket creation, configuration, hosting) and a dynamic site on Amazon EC2 (instance setup, security groups, server configuration), with live demos and Q&A.",
+    "tags": [
+      "AWS",
+      "S3",
+      "EC2",
+      "Workshop"
+    ]
+  },
+  {
+    "title": "Introduction to AWS and Cloud Computing",
+    "event": "Acropolis Institute of Technology and Research, Indore",
+    "role": "Speaker",
+    "image": "",
+    "description": "An introduction to cloud computing for new students: benefits, models and service types, followed by the key AWS services and features essential for beginners and how students can leverage AWS effectively.",
+    "tags": [
+      "AWS",
+      "Cloud Computing",
+      "Students"
+    ]
+  }
+]

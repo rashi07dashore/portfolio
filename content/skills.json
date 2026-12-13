@@ -1,0 +1,330 @@
+{
+  "groups": [
+    {
+      "name": "AI Agents & Orchestration",
+      "items": [
+        {
+          "n": "LangChain",
+          "logo": "langchain.png"
+        },
+        {
+          "n": "LangGraph",
+          "logo": "langgraph.png"
+        },
+        {
+          "n": "LLM agent workflows",
+          "logo": "llm-workflows.png"
+        },
+        {
+          "n": "Tool integrations",
+          "logo": "mcp.png"
+        },
+        {
+          "n": "Sandboxing AI agents with Docker",
+          "logo": "docker.svg"
+        }
+      ]
+    },
+    {
+      "name": "Models & AI Platforms",
+      "items": [
+        {
+          "n": "Amazon Bedrock",
+          "logo": "aws-bedrock.png"
+        },
+        {
+          "n": "Amazon Bedrock Agents",
+          "logo": "bedrock-agents.png"
+        },
+        {
+          "n": "Anthropic Claude",
+          "logo": "anthropic.svg",
+          "inline": true
+        },
+        {
+          "n": "Pinecone (vector database)",
+          "logo": "pinecone.png"
+        }
+      ]
+    },
+    {
+      "name": "AI-Assisted Development",
+      "items": [
+        {
+          "n": "Claude Code",
+          "logo": "claude.svg",
+          "inline": true
+        },
+        {
+          "n": "Claude Skills",
+          "logo": "claude.svg",
+          "inline": true
+        }
+      ]
+    },
+    {
+      "name": "Languages",
+      "items": [
+        {
+          "n": "Java",
+          "logo": "java.svg"
+        },
+        {
+          "n": "Kotlin",
+          "logo": "kotlin.svg"
+        },
+        {
+          "n": "Python",
+          "logo": "python.svg"
+        },
+        {
+          "n": "C / C++",
+          "logo": "cplusplus.png"
+        },
+        {
+          "n": "JavaScript",
+          "logo": "javascript.svg"
+        },
+        {
+          "n": "SQL",
+          "logo": "sql.png"
+        }
+      ]
+    },
+    {
+      "name": "Frameworks & runtimes",
+      "items": [
+        {
+          "n": "Vert.x",
+          "logo": "eclipsevertdotx.svg",
+          "inline": true
+        },
+        {
+          "n": "Spring Boot",
+          "logo": "spring.svg"
+        },
+        {
+          "n": "Hibernate",
+          "logo": "hibernate.png"
+        }
+      ]
+    },
+    {
+      "name": "Distributed systems & messaging",
+      "items": [
+        {
+          "n": "Apache Kafka",
+          "logo": "apachekafka.svg"
+        },
+        {
+          "n": "Event-Driven Architecture",
+          "logo": "event-driven.png"
+        },
+        {
+          "n": "Microservices",
+          "logo": "microservices.png"
+        },
+        {
+          "n": "REST APIs",
+          "logo": "rest-api.png"
+        },
+        {
+          "n": "System Design",
+          "logo": "system-design.png"
+        },
+        {
+          "n": "Async / Reactive programming",
+          "logo": "async-reactive.png"
+        }
+      ]
+    },
+    {
+      "name": "Data",
+      "items": [
+        {
+          "n": "MySQL",
+          "logo": "mysql.svg"
+        },
+        {
+          "n": "Amazon Aurora MySQL",
+          "logo": "aws-aurora.png"
+        },
+        {
+          "n": "Redis",
+          "logo": "redis.svg"
+        },
+        {
+          "n": "Amazon ElastiCache",
+          "logo": "aws-elasticache.png"
+        },
+        {
+          "n": "Query optimization",
+          "logo": "query-optimization.png"
+        },
+        {
+          "n": "Composite & covering indexes",
+          "logo": "indexes.png"
+        }
+      ]
+    },
+    {
+      "name": "Cloud & DevOps",
+      "items": [
+        {
+          "n": "AWS (EKS, EC2, Aurora, ElastiCache, Auto Scaling, CloudWatch)",
+          "logo": "amazonwebservices.svg"
+        },
+        {
+          "n": "Amazon EKS",
+          "logo": "aws-eks.png"
+        },
+        {
+          "n": "Amazon EC2",
+          "logo": "aws-ec2.png"
+        },
+        {
+          "n": "Docker",
+          "logo": "docker.svg"
+        },
+        {
+          "n": "Linux",
+          "logo": "linux.png"
+        },
+        {
+          "n": "Kubernetes",
+          "logo": "kubernetes.svg"
+        },
+        {
+          "n": "Terraform",
+          "logo": "terraform.png"
+        },
+        {
+          "n": "CI/CD (Jenkins, GitLab)",
+          "logo": "jenkins.png"
+        },
+        {
+          "n": "GitLab",
+          "logo": "gitlab.svg"
+        },
+        {
+          "n": "Cloud migration",
+          "logo": "cloud-migration.png"
+        },
+        {
+          "n": "AWS Lambda",
+          "logo": "lambda.png"
+        },
+        {
+          "n": "Amazon DynamoDB",
+          "logo": "dynamodb.png"
+        },
+        {
+          "n": "Amazon EventBridge",
+          "logo": "eventbridge.png"
+        },
+        {
+          "n": "Google Cloud Platform",
+          "logo": "googlecloud.png"
+        }
+      ]
+    },
+    {
+      "name": "Observability",
+      "items": [
+        {
+          "n": "Grafana",
+          "logo": "grafana.svg"
+        },
+        {
+          "n": "Grafana Tempo",
+          "logo": "grafana-tempo.png"
+        },
+        {
+          "n": "Grafana Loki",
+          "logo": "grafana-loki.png"
+        },
+        {
+          "n": "Prometheus",
+          "logo": "prometheus.png"
+        },
+        {
+          "n": "OpenTelemetry",
+          "logo": "opentelemetry.png"
+        },
+        {
+          "n": "AWS CloudWatch",
+          "logo": "aws-cloudwatch.png"
+        },
+        {
+          "n": "Latency SLOs (P50/P95/P99)",
+          "logo": "latency-slos.png"
+        },
+        {
+          "n": "Alerting",
+          "logo": "alerting.png"
+        }
+      ]
+    },
+    {
+      "name": "Domains",
+      "items": [
+        {
+          "n": "Fintech",
+          "logo": "fintech.png"
+        },
+        {
+          "n": "Payments",
+          "logo": "payments.png"
+        },
+        {
+          "n": "Travel & expense (T&E) platforms",
+          "logo": "travel-expense.png"
+        }
+      ]
+    },
+    {
+      "name": "Certifications",
+      "items": [
+        {
+          "n": "SQL (Basic)",
+          "logo": "sql.png"
+        },
+        {
+          "n": "SQL (Advanced)",
+          "logo": "sql.png"
+        },
+        {
+          "n": "CSS Skill Verification Test",
+          "logo": "css3.svg"
+        },
+        {
+          "n": "Cloud Computing Software Architecture Patterns",
+          "logo": "cloud-migration.png"
+        },
+        {
+          "n": "Claude Code in Action",
+          "logo": "claude.svg",
+          "inline": true
+        }
+      ]
+    }
+  ],
+  "marquee": [
+    "langchain.png",
+    "java.svg",
+    "langgraph.png",
+    "kotlin.svg",
+    "aws-bedrock.png",
+    "apachekafka.svg",
+    "claude.svg",
+    "spring.svg",
+    "amazonwebservices.svg",
+    "docker.svg",
+    "kubernetes.svg",
+    "grafana.svg",
+    "redis.svg",
+    "mysql.svg",
+    "eclipsevertdotx.svg",
+    "gitlab.svg"
+  ]
+}
